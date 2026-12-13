@@ -1,16 +1,156 @@
 # Hayklor
 
+[English guide](#english-guide) · [العربية](#arabic) · [Release history / سجل الإصدارات](#records)
+
+**Hayklor is an offline task planner and habit tracker for Android and the web.** Decide what you want to do every day, what you can finish over 48 hours, and what should take turns across cycles. Hayklor builds your schedule from those rules, gives you credit for partial work, and shows how consistently you follow through on each task.
+
+**Version 2.3.0** · 7 languages · Local storage · No account required
+
+> How can you complete **94.1%** of your plan while finishing only **66.7%** of your math practice? The [study plan below](#study-plan) shows how a task-by-task report reveals what an overall score can hide.
+
+## English guide
+
+[Study plan](#study-plan) · [Reading your results](#results) · [First-time setup](#first-steps) · [Changing the plan](#changes) · [Running Hayklor and keeping backups](#access) · [FAQ](#faq)
+
+### Why 48 hours?
+
+You want to solve ten math problems every two days. Sometimes you finish all ten in one sitting. Other times you solve five today and five tomorrow. You also want to review vocabulary twice **every day**. By the end of day one, five unsolved problems can still be on schedule, while a missed vocabulary session is already overdue.
+
+Hayklor gives the math assignment a full 48-hour cycle. Vocabulary gets two separate 24-hour windows within that cycle. **You choose when the clock starts.** If you begin at 3 p.m. on Saturday, your vocabulary sessions reset at 3 p.m. on Sunday. You still have another day for math. At 3 p.m. on Monday, a new cycle begins and daily tasks reset again. Midnight has no effect on either deadline.
+
+<a name="study-plan"></a>
+
+### Turn a study timetable into a rotating schedule
+
+A **front** (جبهة in Arabic, **task** in the English interface) is a recurring activity with its own progress, notes and history. Give it a name that defines one complete session, such as “Solve ten math problems.” The schedule determines when that session is due. You can change how often it appears and keep the same history.
+
+Suppose you study three subjects and practice English. Enter these rules once.
+
+| What you want to do | Where to set it up | What becomes due |
+| --- | --- | --- |
+| Solve ten math problems every two days | Add the task to **Pinned tasks**. | One math assignment per cycle. |
+| Alternate physics and chemistry, then take a break | In **Rotation groups**, put Physics, Chemistry and **Skip a turn** in that order. | One science lesson per active turn. The group rests every third cycle. |
+| Review English vocabulary twice a day | Set vocabulary to two repetitions in **Daily schedule**. | Two separate circles to fill every 24 hours. |
+
+If the first turn is physics, the first four cycles look like this.
+
+| Cycle | Due within 48 hours | First 24 hours | Second 24 hours |
+| --- | --- | --- | --- |
+| 1 | Math and physics | 2 vocabulary reviews | 2 vocabulary reviews |
+| 2 | Math and chemistry | 2 vocabulary reviews | 2 vocabulary reviews |
+| 3 | Math only | 2 vocabulary reviews | 2 vocabulary reviews |
+| 4 | Math and physics | 2 vocabulary reviews | 2 vocabulary reviews |
+
+In cycle 3, the science group takes a planned break without a penalty. Math and vocabulary continue as usual. **Upcoming cycles** shows the current cycle and the next five, so you can check the rotation before the next lesson is due.
+
+<a name="results"></a>
+
+### How to read your results
+
+Imagine you finish physics, solve five of the ten math problems and complete all four vocabulary reviews. The same work answers four different questions.
+
+| Question | Result | How Hayklor counts it |
+| --- | --- | --- |
+| How much of the cycle did I complete? | **75%** | One physics lesson plus half a math assignment gives 1.5 out of 2. Each required task on the cycle dial carries equal weight. |
+| Did I meet my daily target? | **100% each day** | You logged two reviews in each 24-hour window. The daily indicator resets between windows. |
+| How far did my math task advance? | **1 percentage point** | At 2% per full assignment, half adds 1 percentage point. A progress bar at 12% moves to 13%. |
+| What goes into the longer-term report? | **5.5 out of 6** | The report counts 1.5 completed cycle tasks and 4 daily repetitions against 6 required units. |
+
+#### How closely did you follow the plan?
+
+Hayklor generates a report after every **30 closed cycles**. Open **Progress → Progress reports** to review it. The completion rate divides total credit earned by total work due across the reporting period. A cycle with more required work contributes more units to that calculation.
+
+Suppose you repeat the example on every cycle with a science lesson. When science is on break, you finish all ten math problems and all four vocabulary reviews.
+
+- **20 science cycles** contribute 110 completed units out of 120 due.
+- **10 cycles with a science break** contribute 50 out of 50.
+- **Overall completion is 160 out of 170, or 94.1%.** Math alone comes to **20 out of 30, or 66.7%**. You earned half credit 20 times and full credit 10 times.
+
+That pattern gives you a specific change to try. On cycles when math and science fall together, reserve a second session for the remaining five problems. In the next report, compare your math completion rate with the previous period.
+
+Reports also show full and half entries, the share of entries logged as halves, and how often you paused. Logging two halves earns one full unit of credit and counts as two half entries. Period comparisons appear once two comparable reports are available.
+
+#### How far has a single task progressed?
+
+Choose a progress rate from **0.01% to 5% per full completion**. For a goal of 50 equal practice sessions, set the rate to 2%. Starting at zero, 50 full sessions with no deductions fill the bar. The bar measures practice you logged. It cannot tell you how well you have mastered the subject.
+
+- **Full and half credit.** A full entry adds one increment. A half entry adds half that amount and keeps its credit when the window closes.
+- **Missed work.** At a normal reset, each required slot left completely empty costs one increment of that task’s progress, down to zero. Each empty daily circle counts separately when its 24-hour window ends.
+- **Rate changes.** Changing the rate recalculates accumulated progress. To adjust how often a task comes up, edit its schedule and leave its rate alone.
+
+Tap a task’s bar in **Progress** to inspect its history, peak progress, deductions and completion rate. For an overview, switch the chart between the last 5, 15 or 45 cycles. The current point moves as you log work. Cycles with no required cycle tasks have no point on the chart. You can also see your average over the last five scored cycles and your streak of cycles at **80% or higher**.
+
+<a name="first-steps"></a>
+
+### Set up your first schedule
+
+1. Open **Progress → Tasks & schedule**. Rename an existing task or add a new one. Pick a category and a progress rate. Choose a name with a clear halfway point, such as “Read four pages.”
+2. Use **Pinned tasks** for work due every cycle, **Rotation groups** for activities that take turns, or **Daily schedule** for tasks you repeat 1 to 10 times per 24 hours. Pinned tasks and rotation groups share a limit of ten slots. Each group uses one slot regardless of how many members it has.
+3. Check **Upcoming cycles**. Changes to pinned tasks and rotation groups start next cycle. Daily edits take effect immediately, so check which circles you have already filled before reducing the repetition count.
+4. Open **Cycle**. Tap **Log progress** twice within 0.75 seconds to record half. Repeat the double tap when you finish the rest. To log a full session in one go, press and hold for 0.9 seconds. **Undo** reverses the last step.
+5. In **Notes**, leave yourself a starting point for next time. For example, “Finished problem 5. Retry problem 3 before moving on.” Hayklor saves the note with the task. Paste a lesson link into the note to keep it within reach.
+
+To replay the 37-step walkthrough, open **Notes → Interactive guide**.
+
+<a name="changes"></a>
+
+### When your plans change
+
+| Situation | What to do |
+| --- | --- |
+| You always stretch after swimming. | Link stretching to swimming in its rotation group. Both tasks gain or lose progress at their own rates, and each has its own completion history. They share one slot on the cycle dial. |
+| You read a book outside your schedule. | Choose **Extra task** to log one optional activity per cycle. It contributes to your entries and task progress without adding a requirement to your report. |
+| You know you will be away. | Open **Cycle timer**, choose **Pause** and set a return time for a break without penalties. Closing the app leaves the clock running. Hayklor accounts for elapsed windows when you return. |
+| You want your revised schedule to start now. | Choose **Start next cycle now**. Review the closing preview and check **No penalty** before confirming. Daily tasks reset too. |
+| A semester ends and you want to keep your results. | Archive the task from its history. It leaves the schedule and keeps its progress, notes and history. Choose a new schedule when you restore it. Permanent deletion erases its history. |
+
+<a name="access"></a>
+
+### Running Hayklor and protecting your data
+
+The [Hayklor repository](https://github.com/kwrwzky/Hayklor) documents the project and its release history. The source code is private. If you already have a distribution package, follow the instructions for your platform.
+
+- **Android** — Install the APK and open the app. You can enable reminders six hours before a cycle ends and one hour before daily tasks reset when work is still pending. You can also turn on a new-cycle notification. Delivery depends on notification permissions and battery settings.
+- **Web** — Extract the entire web package and open `index.html` in a modern browser. Keep the accompanying files together. The app runs without a server. The web version does not provide background reminders.
+- **Languages** — Choose Arabic, English, French, German, Spanish, Korean or Simplified Chinese. Open **Cycle → Language** just below **Appearance**.
+
+**Before updating or switching devices**, open **Progress → Backups → Save file**. Check that the file exists where you saved it. Data stays on your device and does not sync automatically. You may need to restore a backup if you change browsers or move the web folder.
+
+The readable `JSON` backup contains your schedule, notes, archive and history. Keep it private. Check the restore preview before replacing your current data. You can undo the most recent restore on that device. Keep a backup from your previous version if you may need to roll back. Older versions may be unable to read the archive and history introduced in 2.3.0.
+
+<a name="faq"></a>
+
+### Frequently asked questions
+
+**Can Hayklor turn a photo or Excel timetable into tasks automatically?**
+
+In 2.3.0 you enter your tasks and repetition rules manually. Hayklor then selects the tasks due each cycle and previews upcoming rotations. Import accepts Hayklor backups only.
+
+**Can I schedule a class for a specific time?**
+
+Hayklor works best for tasks you can finish within a flexible window. Keep a Tuesday 9 a.m. lecture in your calendar and use Hayklor to track the exercises and revision that follow it.
+
+**Can I use it outside school?**
+
+Yes. Pin a walk to every cycle, rotate between swimming, cycling and a rest turn, and set a daily goal of reading four pages. Each task keeps its own history, even when several tasks share a category.
+
+[Back to top](#hayklor) · [العربية](#arabic) · [Release history](#records)
+
+---
+
+<a name="arabic"></a>
+
+## الدليل العربي
+
 **تطبيق لتنظيم المهام وتتبّع العادات دون إنترنت.** حوّل جدولك إلى جبهات، لكلّ منها سجلّ وتقدّم مستقلّان. حدّد ما يتكرّر يوميًا، وما تريد إنجازه خلال 48 ساعة، وما يتناوب من دورة إلى أخرى. يعرض Hayklor ما عليك الآن، ويحتسب نصف الإنجاز، ويقيس مدى التزامك بكل جبهة على حدة.
 
-**Hayklor is an offline task planner and habit tracker for Android and the web.** Build a rotating schedule with 48-hour cycles, daily repetitions and planned rest. Track partial completions, long-term progress per task and adherence to your plan.
-
-[English guide](#english-guide) · [مثال عملي](#example) · [قراءة النتائج](#metrics) · [إعداد جدولك](#setup) · [سجل الإصدارات](#records)
+[English guide](#english-guide) · [مثال عملي](#example) · [قراءة النتائج](#metrics) · [إعداد جدولك](#setup) · [تغيير الخطة](#changes-ar) · [التشغيل والخصوصية](#access-ar) · [أسئلة شائعة](#faq-ar) · [سجل الإصدارات](#records)
 
 **الإصدار المشروح 2.3.0** · أندرويد ومتصفّح الويب · 7 لغات · بيانات محلية · بلا حساب
 
 > كيف يمكن أن تلتزم بـ **94.1٪** من جدولك وتنجز **66.7٪** فقط من خطّة الرياضيات؟ يوضّح [المثال الدراسي](#example) كيف تكشف تقارير الجبهات ما يخفيه المتوسط العام.
 
-## لماذا 48 ساعة؟
+### لماذا 48 ساعة؟
 
 تريد أن تحلّ عشر مسائل كل يومين. أحيانًا تحلّها دفعة واحدة، وأحيانًا تقسمها على جلستين. وفي الوقت نفسه، تريد مراجعة المفردات مرتين **كل يوم**. لو سجّلت الاثنين كعادتين يوميتين، فكيف تفرّق بين تأجيل نصف المسائل إلى الغد وتفويت مراجعة اليوم؟
 
@@ -18,7 +158,7 @@
 
 <a name="example"></a>
 
-## من جدول دراسي إلى جبهات
+### من جدول دراسي إلى جبهات
 
 **الجبهة** مهمة تحتفظ بتقدّمها وملاحظاتها وسجلّها عبر الدورات. خذ «حلّ عشر مسائل» مثلًا. اسم الجبهة يحدّد ما تعتبره إنجازًا كاملًا، وجدولها يحدّد متى يصبح ذلك الإنجاز مطلوبًا. تستطيع تغيير موعد ظهورها مع الاحتفاظ بما أنجزته فيها.
 
@@ -43,7 +183,7 @@
 
 <a name="metrics"></a>
 
-## كيف تقرأ النتائج؟
+### كيف تقرأ النتائج؟
 
 لنفترض أنك أنهيت درس الفيزياء، وحللت خمس مسائل من عشر، وأتممت مراجعات الإنجليزية الأربع. كيف تظهر هذه الحصيلة في التطبيق؟
 
@@ -54,7 +194,7 @@
 | كم أضفت إلى جبهة الرياضيات؟ | **نقطة مئوية واحدة** | إذا ضبطت معدل النمو على 2٪ للإنجاز الكامل، يضيف النصف 1٪. ينتقل شريط الجبهة مثلًا من 12٪ إلى 13٪. |
 | ماذا يدخل في تقرير الالتزام؟ | **5.5 من 6** | تُضاف حصيلة الدورة والمراجعات الأربع إلى مجاميع فترة التقرير. |
 
-### التزامك بالخطة
+#### التزامك بالخطة
 
 بعد كل **30 دورة مغلقة** يصدر تقرير يجمع ما أنجزته ويقسمه على ما استحقّ عليك خلال الفترة. في المثال، إذا كرّرت الحصيلة نفسها في كل دورة فيها درس علوم، وأكملت الرياضيات والمراجعات في دورات الراحة، فستكون النتيجة كالتالي.
 
@@ -66,7 +206,7 @@
 
 يعرض التقرير أيضًا عدد التسجيلات الكاملة والنصفية، ونسبة التسجيلات النصفية، ومرّات التوقّف. تسجيل نصفين يُعطيك وحدة إنجاز كاملة ويظهر كتسجيلين نصفيين. تبدأ المقارنة بالفترة السابقة عند توفّر فترتين قابلتين للمقارنة.
 
-### تقدّم الجبهة
+#### تقدّم الجبهة
 
 لكل جبهة معدل نمو تختاره بين **0.01٪ و5٪** للإنجاز الكامل. استخدمه لتحديد معنى الشريط بالنسبة لك. إذا كان هدفك 50 حصة متساوية، فمعدل 2٪ يوصلك من الصفر إلى 100٪ بعد 50 حصة كاملة دون خصومات. يقيس الشريط ما سجّلته وفق هذا المعيار، ولا يختبر إتقانك للمادة.
 
@@ -78,7 +218,7 @@
 
 <a name="setup"></a>
 
-## كيف تبني جدولك الأول؟
+### كيف تبني جدولك الأول؟
 
 1. افتح **القياس ← المهام والجدول**. جرّب إعادة تسمية مهمة موجودة أو أضف جبهة جديدة. اختر فئتها ومعدل نموّها. اكتب اسمًا تستطيع الحكم على نصفه، مثل «قراءة أربع صفحات».
 2. ضع المهمة في **الثوابت** إذا أردتها كل دورة، أو في **مجموعات التدوير** إذا كانت تتناوب مع غيرها، أو في **الجدول اليومي** إذا أردت من مرة إلى عشر مرات كل 24 ساعة. تتّسع الدورة لعشر خانات مشتركة بين الثوابت ومجموعات التدوير. تشغل المجموعة خانة واحدة مهما تعدّد أعضاؤها.
@@ -88,7 +228,9 @@
 
 يمكنك إعادة الجولة المكوّنة من 37 خطوة من **الملاحظات ← الشرح التفاعلي**.
 
-## عندما تتغيّر الخطة
+<a name="changes-ar"></a>
+
+### عندما تتغيّر الخطة
 
 | الموقف | ما يمكنك فعله |
 | --- | --- |
@@ -98,7 +240,9 @@
 | تريد تطبيق الجدول الجديد مبكرًا | اختر «بدء الدورة القادمة الآن». راجع معاينة الإغلاق وحالة «بلا خصم» قبل التأكيد. تبدأ اليوميات من جديد أيضًا. |
 | انتهى فصل دراسي وتريد الاحتفاظ بنتائجه | أرشف الجبهة من سجلّها. تخرج من الجدول وتحتفظ بتقدّمها وملاحظاتها وسجلّها. عند استعادتها تختار لها موعدًا جديدًا. الحذف النهائي يمحو سجلّها. |
 
-## التشغيل والخصوصية
+<a name="access-ar"></a>
+
+### التشغيل والخصوصية
 
 يوثّق [مستودع Hayklor](https://github.com/kwrwzky/Hayklor) المشروع وتاريخ إصداراته. الشيفرة المصدرية خاصة. إذا كانت لديك حزمة الإصدار، فاختر طريقة التشغيل المناسبة.
 
@@ -110,7 +254,9 @@
 
 تتضمّن نسخة `JSON` جدولك وملاحظاتك وأرشيفك وسجلّك، ويمكن قراءة محتواها، فاحتفظ بها في مكان خاص. راجع معاينة النسخة قبل الاستعادة. يمكنك التراجع عن آخر استعادة على الجهاز. احتفظ بنسخة من إصدارك السابق إذا كنت تنوي الرجوع إليه، فالإصدارات الأقدم قد لا تقرأ سجلّ 2.3.0 وأرشيفه.
 
-## أسئلة شائعة
+<a name="faq-ar"></a>
+
+### أسئلة شائعة
 
 **هل أستطيع إعطاء Hayklor صورة جدولي أو ملف Excel ليحوّله تلقائيًا؟**
 
@@ -126,34 +272,11 @@
 
 ---
 
-## English guide
-
-**Hayklor 2.3.0** helps you plan recurring work that does not fit a daily checklist. A *front* (جبهة, called a *task* in the English interface) keeps its own progress, history and notes across cycles. You define what a full completion means and how often it is due.
-
-### Build a rotating study plan
-
-Open **Progress → Tasks & schedule**. Pin ten math problems for every 48-hour cycle. Create a rotation group with physics, chemistry and **Skip a turn**. Set vocabulary practice to twice per day. **Upcoming cycles** shows the current cycle and the next five. Changes to pinned tasks and rotations take effect next cycle. Daily edits apply immediately.
-
-Start at 3 p.m. on Saturday and your daily tasks refresh at 3 p.m. on Sunday. You still have until Monday at 3 p.m. to finish the math problems and the assigned science lesson. The rest turn pauses only the science group.
-
-### Read your results
-
-- **Cycle completion** counts pinned tasks and active rotation groups. Finish physics and five of ten math problems to score **75%**. Double-tap for half credit, repeat to finish, or press and hold for full credit.
-- **Daily completion** tracks each 24-hour window separately. Completing both vocabulary sessions each day gives you four completed repetitions over the cycle.
-- **Task progress** grows at the rate you set. With a 2% rate, half a math session adds one percentage point. An empty required slot normally costs one full increment at closing, down to zero. A logged half keeps its credit.
-- **Progress reports** compare completed units with all units due over 30 closed cycles. The example contributes **5.5 of 6**. Repeat that result on all 20 science cycles and complete everything on the 10 rest cycles. Overall adherence reaches **94.1%** (160/170), yet math alone comes to **66.7%** (20/30).
-
-Use a linked task for work that always happens together. Record one optional extra task per cycle without adding a new obligation. Archive a task to keep its history and notes, then schedule it again when you bring it back.
-
-### Access and data
-
-This repository documents the project and its release history. The source code is private. If you have a distribution package, install the Android APK or extract the full web package and open `index.html`. Android reminders depend on system permissions and battery settings.
-
-Hayklor works offline without an account. Set up your schedule manually. Import supports Hayklor backups, with no automatic spreadsheet or calendar import. Data stays on your device. Before updating or switching devices, use **Progress → Backups → Save file** and keep the readable JSON file private.
-
 <a name="records"></a>
 
-## سجل الإصدارات
+## Release history · سجل الإصدارات
+
+This index covers 18 builds from 0.10.0 through 2.3.0, sorted by version. The index was compiled on December 13, 2026. That date does not establish when each build was published. To check a copy, compare both its size in bytes and its `SHA-256` digest with the row for that version.
 
 يوثّق الفهرس 18 إصدارًا من 0.10.0 إلى 2.3.0. أُعدّ في 13 ديسمبر 2026، ورتّبت الملفات حسب رقم الإصدار. تاريخ إعداد الفهرس لا يحدّد تواريخ النشر. لمقارنة ملف لديك بالنسخة المحفوظة، طابق حجمه بالبايت وبصمة `SHA-256` مع صف الإصدار نفسه.
 
