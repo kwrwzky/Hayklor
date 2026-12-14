@@ -1,0 +1,7 @@
+{
+  "name": "hayclor-neo-deco-tests",
+  "private": true,
+  "description": "Regression suite for the Hayclor web app (www/). Not part of the APK.",
+  "scripts": { "test": "node suite.js ../www" },
+  "devDependencies": { "jsdom": "^26.0.0" }
+}
