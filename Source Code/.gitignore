@@ -1,0 +1,6 @@
+android/keystore/
+android/build/
+tests/node_modules/
+tests/last-results.json
+tests/shots/
+*.jks
