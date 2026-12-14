@@ -1,2 +1,5 @@
-# The detached SSH signature is not Standard ML source.
-Hayklor-18.md.sig linguist-detectable=false
+# Count the current source tree. Earlier builds and release artifacts are distributed separately.
+"Historical Archive/**" -linguist-detectable
+"Final Release/**" -linguist-detectable
+# This detached SSH signature is plain text, not a Standard ML interface.
+"Final Release/Hayklor-18.md.sig" linguist-language=Text -linguist-detectable

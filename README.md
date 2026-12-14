@@ -1,6 +1,6 @@
 # Hayklor
 
-**[Download Android APK](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/Hayklor-2.3.0.apk)** · **[Download source ZIP](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/hayklor-2.3.0-source.zip)** · [zlib License](LICENSE) · [العربية](#arabic)
+**[Download Android APK](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/Hayklor-2.3.0.apk)** · **[Browse source](https://github.com/kwrwzky/Hayklor/tree/main/Source%20Code)** · **[Download source ZIP](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/hayklor-2.3.0-source.zip)** · [zlib License](LICENSE) · [العربية](#arabic)
 
 **Hayklor 2.3.0** is an open-source, offline task planner and habit tracker for Android and the web. Turn your timetable into daily tasks, 48-hour goals and rotating activities. Log full or half sessions and see how consistently you follow through on each task.
 
@@ -146,7 +146,7 @@ Yes. Pin a walk to every cycle, rotate between swimming, cycling and a rest turn
 
 ## الدليل العربي
 
-**[تحميل تطبيق أندرويد (APK)](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/Hayklor-2.3.0.apk)** · **[تحميل الشيفرة المصدرية (ZIP)](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/hayklor-2.3.0-source.zip)** · [رخصة zlib](LICENSE) · [الدليل الإنجليزي (English)](#english-guide)
+**[تحميل تطبيق أندرويد (APK)](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/Hayklor-2.3.0.apk)** · **[تصفّح الشيفرة](https://github.com/kwrwzky/Hayklor/tree/main/Source%20Code)** · **[تحميل الشيفرة المصدرية (ZIP)](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/hayklor-2.3.0-source.zip)** · [رخصة zlib](LICENSE) · [الدليل الإنجليزي (English)](#english-guide)
 
 **هايكلور 2.3.0** تطبيق مفتوح المصدر لتنظيم المهام وتتبّع العادات دون إنترنت على أندرويد والويب. حوّل جدولك إلى جبهات يومية وأهداف تمتدّ على 48 ساعة وأنشطة تتناوب بين الدورات. سجّل إنجازًا كاملًا أو نصف إنجاز وتابع مدى التزامك بكل جبهة على حدة.
 
