@@ -146,7 +146,7 @@ Yes. Pin a walk to every cycle, rotate between swimming, cycling and a rest turn
 
 ## الدليل العربي
 
-**[تحميل تطبيق أندرويد (APK)](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/Hayklor-2.3.0.apk)** · **[تحميل الشيفرة المصدرية (ZIP)](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/hayklor-2.3.0-source.zip)** · [رخصة zlib](LICENSE) · [English](#english-guide)
+**[تحميل تطبيق أندرويد (APK)](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/Hayklor-2.3.0.apk)** · **[تحميل الشيفرة المصدرية (ZIP)](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/hayklor-2.3.0-source.zip)** · [رخصة zlib](LICENSE) · [الدليل الإنجليزي (English)](#english-guide)
 
 **هايكلور 2.3.0** تطبيق مفتوح المصدر لتنظيم المهام وتتبّع العادات دون إنترنت على أندرويد والويب. حوّل جدولك إلى جبهات يومية وأهداف تمتدّ على 48 ساعة وأنشطة تتناوب بين الدورات. سجّل إنجازًا كاملًا أو نصف إنجاز وتابع مدى التزامك بكل جبهة على حدة.
 
