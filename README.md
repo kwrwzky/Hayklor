@@ -1,10 +1,12 @@
 # Hayklor
 
-[English guide](#english-guide) · [العربية](#arabic) · [Release history / سجل الإصدارات](#records)
+**[Download Android APK](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/Hayklor-2.3.0.apk)** · **[Download source ZIP](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/hayklor-2.3.0-source.zip)** · [zlib License](LICENSE) · [العربية](#arabic)
 
-**Hayklor is an offline task planner and habit tracker for Android and the web.** Decide what you want to do every day, what you can finish over 48 hours, and what should take turns across cycles. Hayklor builds your schedule from those rules, gives you credit for partial work, and shows how consistently you follow through on each task.
+**Hayklor 2.3.0** is an open-source, offline task planner and habit tracker for Android and the web. Turn your timetable into daily tasks, 48-hour goals and rotating activities. Log full or half sessions and see how consistently you follow through on each task.
 
-**Version 2.3.0** · 7 languages · Local storage · No account required
+**7 languages** · Local storage · No account required
+
+[English guide](#english-guide) · [Release files and verification](Final%20Release/) · [17 earlier versions](Historical%20Archive/) · [Release history](#records)
 
 > How can you complete **94.1%** of your plan while finishing only **66.7%** of your math practice? The [study plan below](#study-plan) shows how a task-by-task report reveals what an overall score can hide.
 
@@ -108,10 +110,12 @@ To replay the 37-step walkthrough, open **Notes → Interactive guide**.
 
 ### Running Hayklor and protecting your data
 
-The [Hayklor repository](https://github.com/kwrwzky/Hayklor) documents the project and its release history. The source code is private. If you already have a distribution package, follow the instructions for your platform.
+[Download the source](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/hayklor-2.3.0-source.zip) and extract the ZIP. Inside `hayklor/` you’ll find the web app in `www/`, the Android WebView project in `android/`, icon assets in `icons/` and regression tests in `tests/`. See [DEVELOPMENT.md](Final%20Release/DEVELOPMENT.md) for the build setup. Official signing keys and credentials are excluded.
 
-- **Android** — Install the APK and open the app. You can enable reminders six hours before a cycle ends and one hour before daily tasks reset when work is still pending. You can also turn on a new-cycle notification. Delivery depends on notification permissions and battery settings.
-- **Web** — Extract the entire web package and open `index.html` in a modern browser. Keep the accompanying files together. The app runs without a server. The web version does not provide background reminders.
+Hayklor source code is available under the [zlib License](LICENSE). The fonts keep their own SIL Open Font License notices in `www/fonts/`.
+
+- **Android** — [Download the APK](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/Hayklor-2.3.0.apk) and install it on your device. You can enable reminders six hours before a cycle ends and one hour before daily tasks reset when work is still pending. You can also turn on a new-cycle notification. Delivery depends on notification permissions and battery settings.
+- **Web** — Open `hayklor/www/index.html` from the extracted ZIP in a modern browser. Keep the accompanying files together. The app runs without a server. The web version does not provide background reminders.
 - **Languages** — Choose Arabic, English, French, German, Spanish, Korean or Simplified Chinese. Open **Cycle → Language** just below **Appearance**.
 
 **Before updating or switching devices**, open **Progress → Backups → Save file**. Check that the file exists where you saved it. Data stays on your device and does not sync automatically. You may need to restore a backup if you change browsers or move the web folder.
@@ -142,11 +146,15 @@ Yes. Pin a walk to every cycle, rotate between swimming, cycling and a rest turn
 
 ## الدليل العربي
 
-**تطبيق لتنظيم المهام وتتبّع العادات دون إنترنت.** حوّل جدولك إلى جبهات، لكلّ منها سجلّ وتقدّم مستقلّان. حدّد ما يتكرّر يوميًا، وما تريد إنجازه خلال 48 ساعة، وما يتناوب من دورة إلى أخرى. يعرض Hayklor ما عليك الآن، ويحتسب نصف الإنجاز، ويقيس مدى التزامك بكل جبهة على حدة.
+**[تحميل تطبيق أندرويد (APK)](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/Hayklor-2.3.0.apk)** · **[تحميل الشيفرة المصدرية (ZIP)](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/hayklor-2.3.0-source.zip)** · [رخصة zlib](LICENSE) · [English](#english-guide)
 
-[English guide](#english-guide) · [مثال عملي](#example) · [قراءة النتائج](#metrics) · [إعداد جدولك](#setup) · [تغيير الخطة](#changes-ar) · [التشغيل والخصوصية](#access-ar) · [أسئلة شائعة](#faq-ar) · [سجل الإصدارات](#records)
+**هايكلور 2.3.0** تطبيق مفتوح المصدر لتنظيم المهام وتتبّع العادات دون إنترنت على أندرويد والويب. حوّل جدولك إلى جبهات يومية وأهداف تمتدّ على 48 ساعة وأنشطة تتناوب بين الدورات. سجّل إنجازًا كاملًا أو نصف إنجاز وتابع مدى التزامك بكل جبهة على حدة.
 
-**الإصدار المشروح 2.3.0** · أندرويد ومتصفّح الويب · 7 لغات · بيانات محلية · بلا حساب
+**7 لغات** · بيانات محلية · بلا حساب
+
+[ملفات الإصدار والتحقّق منها](Final%20Release/) · [أرشيف الإصدارات السابقة الـ17](Historical%20Archive/) · [سجلّ الإصدارات](#records)
+
+[مثال عملي](#example) · [قراءة النتائج](#metrics) · [إعداد جدولك](#setup) · [تغيير الخطة](#changes-ar) · [التشغيل والخصوصية](#access-ar) · [أسئلة شائعة](#faq-ar)
 
 > كيف يمكن أن تلتزم بـ **94.1٪** من جدولك وتنجز **66.7٪** فقط من خطّة الرياضيات؟ يوضّح [المثال الدراسي](#example) كيف تكشف تقارير الجبهات ما يخفيه المتوسط العام.
 
@@ -244,10 +252,12 @@ Yes. Pin a walk to every cycle, rotate between swimming, cycling and a rest turn
 
 ### التشغيل والخصوصية
 
-يوثّق [مستودع Hayklor](https://github.com/kwrwzky/Hayklor) المشروع وتاريخ إصداراته. الشيفرة المصدرية خاصة. إذا كانت لديك حزمة الإصدار، فاختر طريقة التشغيل المناسبة.
+[حمّل الشيفرة المصدرية](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/hayklor-2.3.0-source.zip) وفكّ ضغط الملف. داخل `hayklor/`، يحتوي المجلّد `www/` على تطبيق الويب و`android/` على مشروع أندرويد و`icons/` على الأيقونات و`tests/` على الاختبارات. يشرح ملف [DEVELOPMENT.md](Final%20Release/DEVELOPMENT.md) متطلبات البناء. لا تتضمن الحزمة مفاتيح التوقيع الرسمية أو بيانات الدخول.
 
-- **أندرويد** — ثبّت حزمة `APK` وافتح التطبيق. تستطيع تفعيل تذكير قبل نهاية الدورة بست ساعات، وآخر قبل تجدّد اليوميات بساعة عند بقاء مهام، وإشعار ببداية الدورة. يعتمد وصول التنبيهات على إذن الإشعارات وإعدادات البطارية.
-- **الويب** — فكّ ضغط حزمة الويب كاملة وافتح `index.html` في متصفّح حديث. احتفظ بالملفات المرافقة في مكانها. تعمل الواجهة دون خادم، ولا تعتمد نسخة الويب على تذكيرات في الخلفية.
+شيفرة Hayklor متاحة بموجب [رخصة zlib](LICENSE). تحتفظ الخطوط بتراخيصها المستقلة من نوع SIL Open Font License داخل `www/fonts/`.
+
+- **أندرويد** — [نزّل ملف APK](https://github.com/kwrwzky/Hayklor/raw/refs/heads/main/Final%20Release/Hayklor-2.3.0.apk) وثبّته على جهازك. تستطيع تفعيل تذكير قبل نهاية الدورة بست ساعات، وآخر قبل تجدّد اليوميات بساعة عند بقاء مهام، وإشعار ببداية الدورة. يعتمد وصول التنبيهات على إذن الإشعارات وإعدادات البطارية.
+- **الويب** — بعد فكّ الضغط، افتح `hayklor/www/index.html` في متصفّح حديث. احتفظ بالملفات المرافقة في مكانها. تعمل الواجهة دون خادم، ولا تعتمد نسخة الويب على تذكيرات في الخلفية.
 - **اللغات** — العربية والإنجليزية والفرنسية والألمانية والإسبانية والكورية والصينية المبسطة. غيّر اللغة من تبويب «الدورة» أسفل «المظهر».
 
 **قبل التحديث أو تغيير الجهاز**، افتح **القياس ← النسخ الاحتياطي ← حفظ ملف** وتحقّق من وجود الملف. البيانات محلية ولا تتزامن تلقائيًا بين الأجهزة. قد تحتاج إلى الاستعادة إذا غيّرت المتصفّح أو نقلت مجلّد الويب.
@@ -283,7 +293,9 @@ This index covers 18 builds from 0.10.0 through 2.3.0, sorted by version. The in
 <details>
 <summary>عرض بصمات الإصدارات والأرشيف · Release fingerprints and archive verification</summary>
 
-Hayklor tracks tasks, rotations and progress over 48-hour cycles. The SHA-256 values below identify the exact historical HTML and Android builds retained by the project. Source code and signing material are kept private.
+The [signed inventory](Final%20Release/Hayklor-18.md) covers the HTML and APK files below. The source ZIP was published under zlib after the two timestamps. Use the [release checksums](Final%20Release/SHA256SUMS.txt) to verify it.
+
+يشمل [السجل الموقّع](Final%20Release/Hayklor-18.md) ملفات HTML وAPK أدناه. نُشر ملف الشيفرة برخصة zlib بعد إصدار الختمين. للتحقّق منه، استخدم [بصمات الإصدار](Final%20Release/SHA256SUMS.txt).
 
 | Version | Format | Bytes | SHA-256 |
 |---|---|---:|---|
@@ -306,9 +318,11 @@ Hayklor tracks tasks, rotations and progress over 48-hour cycles. The SHA-256 va
 | 2.2.0 | APK | 2338857 | `ac0f549ab9b7ecd46529019f1624ab9d462c5876c6637bc64556b20184c7ef43` |
 | 2.3.0 | APK | 2362385 | `6b974013a3912d230e1855da0d758e4da603a8194652840c7705b0567275b1cb` |
 
-### Archive verification
+### Archive verification · التحقّق من الأرشيف
 
-The private inventory covers the 18 builds above and their available companion packages. The SHA-256 digests identify a single snapshot. They allow independent comparison if the retained files are presented later.
+These two hashes identify the original inventory and its private preservation archive. For the downloadable files, use the [Historical Archive checksums](Historical%20Archive/SHA256SUMS.txt). For 1.0.0, compare the extracted APK with the table above.
+
+تخصّ البصمتان التاليتان الفهرس الأصلي ونسخة الحفظ الخاصة. للتحقّق من الملفات المنشورة، استخدم [بصمات الأرشيف](Historical%20Archive/SHA256SUMS.txt). للإصدار 1.0.0، قارن بصمة ملف APK بعد استخراجه بالجدول أعلاه.
 
 **Inventory manifest (manifest.json)**
 
@@ -320,4 +334,4 @@ The private inventory covers the 18 builds above and their available companion p
 
 </details>
 
-© 2026 [kwrwzky](https://github.com/kwrwzky) · Hayklor · All rights reserved.
+© 2026 [kwrwzky](https://github.com/kwrwzky) · Hayklor · [zlib License](LICENSE)
